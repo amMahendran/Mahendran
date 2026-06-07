@@ -1,0 +1,502 @@
+.parent {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    /* align-content: center; */
+    align-items: center;
+
+    position: fixed;
+    top: -10px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    background-color: white;
+    z-index: 9999;
+    box-sizing: border-box;
+}
+
+ul {
+    display: flex;
+    height: 40px;
+    flex-direction: row;
+    gap: 30px;
+    list-style: none;
+    text-decoration: none;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    margin-right: 30px;
+    padding-top: 30px;
+}
+a:hover
+{
+    text-decoration: underline;
+}
+
+.p1 {
+    font-family: "Lexend Peta", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    width: 100%;
+    font-size: 124px;
+    margin-top: 80px;
+}
+.im1
+{
+    margin-top: 100px;
+}
+.img1 {
+    position: relative;
+    display: block;
+}
+.img2 {
+    position: absolute;
+    left: 1100px;
+    top: 470px;
+    width: 350px;
+    height: 50px;
+    background-color: rgb(154, 99, 205);
+    border: none;
+    color: aliceblue;
+    font-size: 15px;
+}
+
+.img2:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+}
+/* .img2x1
+{
+    animation: img_scroll 2s 250ms 1 down;
+}
+@keyframes img_scroll 
+{
+    from
+    {
+        top: 0px;
+    }
+    to
+    {
+        scroll-margin-top: 100px;
+    }
+} */
+.p2 {
+    position: absolute;
+    top: 470px;
+    left: 40px;
+    color: white;
+    font-size: 25px;
+}
+
+.t1 {
+    position: absolute;
+    left: 40px;
+    top: 500px;
+    color: white;
+    font-size: 25px;
+}
+
+.ht1 {
+    font-size: 60px;
+    font-family: "Lexend Peta", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    width: 90%;
+    padding-left: 30px;
+
+    scroll-margin-top: 100px;
+}
+
+.p3 {
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 30px;
+    width: 1200px;
+    word-spacing: 0px;
+    font-size: 40px;
+}
+
+.t2 {
+    width: 450px;
+    height: 300px;
+    float: right;
+    font-size: 18px;
+    margin-right: 30px;
+}
+
+.im2 {
+    margin-left: 765px;
+    width: 225px;
+    height: 225px;
+}
+
+.box-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.t3 {
+    width: 1000px;
+    height: 80px;
+}
+
+.t3x1 {
+    font-size: 60px;
+    font-weight: bolder;
+    margin-left: 60px;
+}
+
+.t3x2 {
+    width: 700px;
+    margin-left: 400px;
+    margin-top: 70px;
+    margin-right: 40px;
+    font-size: 18px;
+}
+
+.box {
+    background-color: rgb(194, 192, 192);
+    width: 100%;
+    height: 800px;
+    border: none;
+}
+.par1
+{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    margin-left: 300px;
+    margin-top: 100px;
+}
+.child1
+{
+    width: 250px;
+    height: 250px;
+    font-size: 25px;
+    font-weight: light;
+}
+.par2
+{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    margin-left: 300px;
+    /* margin-top: 50px; */
+}
+.child2
+{
+    width: 250px;
+    height: 100px;
+    font-size: 20px;
+    font-weight: light;
+}
+.ht2
+{
+    font-size: 60px;
+    font-family: "Lexend Peta", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    width: 90%;
+    padding-left: 30px;
+}
+.par3
+{
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 30px;
+    width: 1200px;
+    word-spacing: 0px;
+    font-size: 40px;
+}
+.parent2
+{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    width: 1200;
+    height: 150px;
+}
+.parent3
+{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    width: 1200;
+    height: 150px;
+}
+.parent4
+{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    width: 1200;
+    height: 150px;
+}
+.contact
+{
+    margin-top: 100px;
+    position: relative;
+    height: 1000px;
+}
+.im3
+{
+    position: absolute;
+    width: 100%;
+    height: 1000px;
+}
+.details
+{
+    display: block;
+    position: absolute;
+    color: aliceblue;
+    background-color: lightgray;
+    width: 750px;
+    height: 375px;
+    top: 450px;
+    left: 700px;
+    color: black;
+}
+.p7
+{
+    position: absolute;
+    color: aliceblue;
+    font-size:70px;
+    margin-left: 50px;
+    margin-top: 55px;
+    font-family: "Lexend Peta", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    letter-spacing: -10px;
+}
+.det1
+{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    flex-wrap: wrap;
+    
+}
+.sp1
+{
+    flex-basis: 35%;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.inp1
+{
+    background-color:lightgray;
+    border-bottom: 2px solid black;
+    border-left: none;
+    border-top: none;
+    border-right: none;
+    outline-style: none;
+    margin-top: 35px;
+    width: 260px;
+    font-size: 15px;
+}
+.inp2
+{
+    background-color:lightgray;
+    border-bottom: 2px solid black;
+    border-left: none;
+    border-top: none;
+    border-right: none;
+    outline-style: none;
+    margin-top: 35px;
+    width: 300px;
+    font-size: 15px;
+}
+.inp3
+{
+    background-color:lightgray;
+    border-bottom: 2px solid black;
+    border-left: none;
+    border-top: none;
+    border-right: none;
+    outline-style: none;
+    margin-top: 35px;
+    width: 260px;
+    font-size: 15px;
+}
+.inp4
+{
+    background-color:lightgray;
+    border-bottom: 2px solid black;
+    border-left: none;
+    border-top: none;
+    border-right: none;
+    outline-style: none;
+    margin-top: 35px;
+    width: 300px;
+    font-size: 15px;
+}
+.inp5
+{
+    background-color:lightgray;
+    border-bottom: 2px solid black;
+    border-left: none;
+    border-top: none;
+    border-right: none;
+    outline-style: none;
+    margin-top: 25px;
+    width: 667px;
+    font-size: 15px;
+}
+.but1
+{
+    width: 675px;
+    height: 40px;
+    margin-left: 20px;
+    background-color: rgb(53, 38, 38);
+    color: white;
+    border: none;
+}
+.but1:hover
+{
+    background-color: rgb(182, 122, 186);
+}
+
+.p8
+{
+    position: absolute;
+    width: 500px;
+    margin-top: 850px;
+    margin-left: 35px;
+    color: white;
+    font-size: 25px;
+    text-shadow: 2px 2px black;
+}
+.bel
+{
+    display: flex;
+    /* justify-content: space-around; */
+    flex-direction: row;
+    width: 100%;
+    height: 635px;
+    background-color: rgb(53, 38, 38);
+}
+.para4
+{
+    margin-top: 50px;
+    width: 400px;
+    height: 200px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+ .para1
+ {
+    text-align: left;
+ }
+ .para2
+ {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    margin-left: 40px;
+    margin-top: 50px;
+ }
+ .para3
+ {
+    margin-top: 40px;
+    margin-left: 40px;
+    color: white;
+ }
+ .inp7
+ {
+    width: 450px;
+    margin-left: 40px;
+    margin-top: 10px;
+    outline: none;
+    border-bottom: 2px solid white;
+    background-color: rgb(53, 38, 38);
+    border-right: none;
+    color: white;
+ }
+ .inp8
+ {
+    margin-top: 25px;
+    margin-left: 40px;
+    color: white;
+    background-color: rgb(53, 38, 38);
+ }
+ .but2
+ {
+    width: 460px;
+    height: 40px;
+    margin-left: 40px;
+    margin-top: 20px;
+    background-color: white;
+    color: black;
+    outline: none;
+ }
+ .but2:hover
+ {
+    background-color:rgb(112, 63, 158);
+    color: white;
+ }
+ .pa5
+ {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    margin-left: -730px;
+    margin-top: 50px;
+    width: 400px;
+    height: 80px;
+ }
+ .pa6
+ {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    margin-left: -250px;
+    margin-top: 50px;
+    width: 400px;
+    height: 80px;
+ }
+ .im4
+ {
+    /* width: 1350px; */
+    width: 100%;
+    height: 250px;
+    margin-top: 50px;
+    margin-left: 80px;
+ }
+ .para5
+ {
+    display: flex;
+    justify-content:flex-start;
+    flex-direction: row;
+    margin-top: -30px;
+ }
+ .pa7
+ {
+    display: flex;
+    color: white;
+    /* margin-left: 150px; */
+ }
+ .pa7x1
+ {
+    margin-left: 40px;
+ }
+ .pa7x2
+ {
+    margin-left: 200px;
+ }
+ .pa7x3
+ {
+    margin-left: 700px;
+ }
+ html
+ {
+    scroll-behavior: smooth;
+ }
